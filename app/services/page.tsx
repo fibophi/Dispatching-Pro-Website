@@ -331,7 +331,7 @@ export default function ServicesPage() {
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-yellow-400 font-black px-10 py-4 text-xl">
               <Phone className="h-6 w-6 mr-2" />
-              CALL 647-362-6649
+              CALL 647-226-7442
             </Button>
             <Button
               size="lg"
@@ -339,7 +339,7 @@ export default function ServicesPage() {
               className="border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-yellow-400 font-black px-10 py-4 text-xl bg-transparent"
             >
               <a
-                href="https://wa.me/16473626649"
+                href="https://wa.me/16472267442"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center"
@@ -414,7 +414,7 @@ export default function ServicesPage() {
             <div>
               <h4 className="font-black mb-4 text-white">CONTACT</h4>
               <ul className="space-y-2 text-gray-400">
-                <li>Phone: 647-362-6649</li>
+                <li>Phone: 647-226-7442</li>
                 <li>Email: solutions@dispatching.pro</li>
                 <li className="text-yellow-400 font-bold">Available 24/7</li>
               </ul>

@@ -140,7 +140,7 @@ export default function HomePage() {
                     <Phone className="h-8 w-8 text-gray-900" />
                   </div>
                   <h3 className="text-2xl font-black text-white mb-4">CALL / WHATSAPP</h3>
-                  <p className="text-2xl font-bold text-yellow-400 mb-4">647-362-6649</p>
+                  <p className="text-2xl font-bold text-yellow-400 mb-4">647-226-7442</p>
                   <p className="text-gray-400">Talk to a dispatcher in 2 minutes</p>
                 </CardContent>
               </Card>
@@ -149,7 +149,7 @@ export default function HomePage() {
               <Card className="bg-gray-900 border-2 border-gray-700 hover:border-yellow-400 hover:scale-105 transition-all">
                 <CardContent className="p-8 text-center">
                   <a
-                    href="https://wa.me/16473626649"
+                    href="https://wa.me/16472267442"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block h-full"
@@ -335,7 +335,7 @@ export default function HomePage() {
             >
               <Link href="/contact" className="flex items-center">
                 <Phone className="h-5 w-5 md:h-6 md:w-6 mr-2" />
-                CALL 647-362-6649
+                CALL 647-226-7442
               </Link>
             </Button>
             <Button
@@ -414,7 +414,7 @@ export default function HomePage() {
             <div>
               <h4 className="font-black mb-4 text-white">CONTACT</h4>
               <ul className="space-y-2 text-gray-400">
-                <li>Phone: 647-362-6649</li>
+                <li>Phone: 647-226-7442</li>
                 <li>Email: solutions@dispatching.pro</li>
                 <li className="text-yellow-400 font-bold">Available 24/7</li>
               </ul>

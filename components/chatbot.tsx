@@ -44,7 +44,7 @@ const PREDEFINED_RESPONSES = {
     "Our team has years of experience! 👨‍💼\n\n✅ Specialized in Dry Van & Reefer freight\n✅ Expert knowledge of USA-Canada cross-border\n✅ Established relationships with 500+ brokers\n✅ Deep understanding of seasonal freight patterns\n✅ Proven track record of success\n\nWant to hear about our client success stories?"
   ],
   contact: [
-    "Ready to boost your revenue? Let's connect! 📞\n\n**FASTEST**: Call/Text 647-362-6649\n**CONVENIENT**: WhatsApp 647-362-6649\n**DETAILED**: Email solutions@dispatching.pro\n\n🕐 Available 24/7 - seriously!\n\nI can help you get started right now. What works best for you?"
+    "Ready to boost your revenue? Let's connect! 📞\n\n**FASTEST**: Call/Text 647-226-7442\n**CONVENIENT**: WhatsApp 647-226-7442\n**DETAILED**: Email solutions@dispatching.pro\n\n🕐 Available 24/7 - seriously!\n\nI can help you get started right now. What works best for you?"
   ]
 }
 
@@ -258,16 +258,16 @@ export default function Chatbot({ onClose }: ChatbotProps) {
                 <Button 
                   size="sm" 
                   className="w-full bg-gray-900 hover:bg-gray-800 text-yellow-400 font-bold"
-                  onClick={() => window.open('tel:6473626649')}
+                  onClick={() => window.open('tel:6472267442')}
                 >
                   <Phone className="h-4 w-4 mr-2" />
-                  Call 647-362-6649
+                  Call 647-226-7442
                 </Button>
                 <Button 
                   size="sm" 
                   variant="outline"
                   className="w-full border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-yellow-400 font-bold bg-transparent"
-                  onClick={() => window.open('https://wa.me/16473626649')}
+                  onClick={() => window.open('https://wa.me/16472267442')}
                 >
                   <MessageSquare className="h-4 w-4 mr-2" />
                   WhatsApp Us

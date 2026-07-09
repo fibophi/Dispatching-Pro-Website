@@ -156,7 +156,7 @@ export default function ContactPageClient() {
                     <Phone className="h-6 w-6 md:h-8 md:w-8 text-gray-900" />
                   </div>
                   <h3 className="text-lg md:text-xl font-black text-white mb-4">CALL / WHATSAPP</h3>
-                  <p className="text-lg md:text-2xl font-bold text-yellow-400 mb-2">647-362-6649</p>
+                  <p className="text-lg md:text-2xl font-bold text-yellow-400 mb-2">647-226-7442</p>
                   <p className="text-sm md:text-base text-gray-400 mb-2">Quickest & most efficient way</p>
                   <div className="flex items-center justify-center gap-2 text-xs md:text-sm text-gray-300">
                     <Phone className="h-3 w-3 md:h-4 md:w-4" />
@@ -249,7 +249,7 @@ export default function ContactPageClient() {
                     <div className="mb-6 p-4 bg-red-900 border border-red-700 rounded-lg flex items-center">
                       <AlertCircle className="h-5 w-5 text-red-400 mr-3" />
                       <p className="text-red-300">
-                        Failed to send message. Please try calling us directly at 647-362-6649.
+                        Failed to send message. Please try calling us directly at 647-226-7442.
                       </p>
                     </div>
                   )}
@@ -426,7 +426,7 @@ export default function ContactPageClient() {
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-yellow-400 font-black px-10 py-4 text-xl">
               <Phone className="h-6 w-6 mr-2" />
-              CALL 647-362-6649
+              CALL 647-226-7442
             </Button>
             <Button
               size="lg"
@@ -434,13 +434,13 @@ export default function ContactPageClient() {
               className="border-2 border-gray-900 text-gray-900 hover:bg-gray-900 hover:text-yellow-400 font-black px-10 py-4 text-xl bg-transparent"
             >
               <a
-                href="https://wa.me/16473626649"
+                href="https://wa.me/16472267442"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center"
               >
                 <MessageSquare className="h-6 w-6 mr-2" />
-                WhatsApp 647-362-6649
+                WhatsApp 647-226-7442
               </a>
             </Button>
           </div>
@@ -509,7 +509,7 @@ export default function ContactPageClient() {
             <div>
               <h4 className="font-black mb-4 text-white">CONTACT</h4>
               <ul className="space-y-2 text-gray-400">
-                <li>Phone: 647-362-6649</li>
+                <li>Phone: 647-226-7442</li>
                 <li>Email: solutions@dispatching.pro</li>
                 <li className="text-yellow-400 font-bold">Available 24/7</li>
               </ul>
