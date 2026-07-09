@@ -183,7 +183,7 @@ export default function BlogPostPage({ params }: { params: { id: string } }) {
           <div className="flex flex-col sm:flex-row gap-6 justify-center">
             <Button size="lg" className="bg-gray-900 hover:bg-gray-800 text-yellow-400 font-black px-10 py-4 text-xl">
               <Phone className="h-6 w-6 mr-2" />
-              CALL 647-362-6649
+              CALL 647-226-7442
             </Button>
             <Button
               size="lg"
@@ -299,7 +299,7 @@ export default function BlogPostPage({ params }: { params: { id: string } }) {
             <div>
               <h4 className="font-black mb-4 text-white">CONTACT</h4>
               <ul className="space-y-2 text-gray-400">
-                <li>Phone: 647-362-6649</li>
+                <li>Phone: 647-226-7442</li>
                 <li>Email: solutions@dispatching.pro</li>
                 <li className="text-yellow-400 font-bold">Available 24/7</li>
               </ul>
