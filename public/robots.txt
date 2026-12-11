@@ -1,15 +1,4 @@
 User-agent: *
 Allow: /
 
-Disallow: /_next/static/
-Disallow: /favicon.ico
-Disallow: /*.woff2
-Disallow: /*.woff
-Disallow: /&
-
-# Sitemap
 Sitemap: https://dispatching.pro/sitemap.xml
-
-# Block admin or sensitive areas (if any in future)
-# Disallow: /admin/
-# Disallow: /api/
