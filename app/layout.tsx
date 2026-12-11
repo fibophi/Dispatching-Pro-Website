@@ -6,10 +6,9 @@ import { GeistMono } from "geist/font/mono"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "Dispatching.Pro - Professional Truck Dispatch Services",
-  description:
-    "Professional dispatch services for Dry Van & Reefer carriers running USA Interstate and Cross-Border freight. 24/7 support, higher rates, no contracts.",
-  keywords: "truck dispatch, freight dispatch, dry van, reefer, cross border, USA interstate, trucking services",
+  metadataBase: new URL("https://dispatching.pro"),
+  title: "Truck Dispatch for U.S. Owner-Operators | Dispatching.Pro",
+  description: "Independent dispatch support for U.S. dry van and reefer owner-operators. Discuss your equipment, lanes, and how you want loads handled.",
   authors: [{ name: "Dispatching.Pro" }],
   icons: {
     icon: "/favicon.ico",
@@ -17,20 +16,12 @@ export const metadata: Metadata = {
     apple: "/favicon.ico",
   },
   openGraph: {
-    title: "Dispatching.Pro - Professional Truck Dispatch Services",
-    description:
-      "Professional dispatch services for Dry Van & Reefer carriers. 24/7 support, higher rates, no contracts.",
-    url: "https://dispatching.pro",
     siteName: "Dispatching.Pro",
     type: "website",
   },
   twitter: {
-    card: "summary_large_image",
-    title: "Dispatching.Pro - Professional Truck Dispatch Services",
-    description:
-      "Professional dispatch services for Dry Van & Reefer carriers. 24/7 support, higher rates, no contracts.",
+    card: "summary",
   },
-    generator: 'v0.app'
 }
 
 export const viewport: Viewport = {
